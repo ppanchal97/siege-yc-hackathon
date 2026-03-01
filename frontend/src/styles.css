@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #ffffff;
+  --color-surface: #f8f8fa;
+  --color-surface-2: #f0f0f4;
+  --color-border: #e0e0e6;
+  --color-text: #1a1a2e;
+  --color-text-dim: #6b6b80;
+  --color-accent: #ff6701;
+  --color-accent-dim: #ff670115;
+  --color-severity-critical: #dc2626;
+  --color-severity-high: #ea580c;
+  --color-severity-medium: #ca8a04;
+  --color-severity-low: #2563eb;
+  --color-severity-info: #6b7280;
+  --color-green: #16a34a;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+@keyframes pulse-border {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 103, 1, 0); }
+  50% { box-shadow: 0 0 0 4px rgba(255, 103, 1, 0.3); }
+}
+
+.vuln-pulse {
+  animation: pulse-border 1s ease-in-out 3;
+}

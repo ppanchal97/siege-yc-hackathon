@@ -1,0 +1,14 @@
+[project]
+name = "siege"
+version = "0.1.0"
+description = "Adversarial security agent with live browser dashboard"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "claude-agent-sdk>=0.1.0",
+    "supermemory>=3.0.0",
+    "playwright>=1.49.0",
+    "python-dotenv>=1.0.0",
+    "pydantic-settings>=2.0.0",
+]
